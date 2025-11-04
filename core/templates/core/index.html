@@ -1,0 +1,26 @@
+{% extends 'core/base.html' %} {% load static %} {% block title %}Home |
+BundleHub{% endblock %} {% block content %}
+<div class="text-center mb-5">
+  <h1 class="fw-bold text-primary">Welcome to BundleHub</h1>
+  <p class="lead text-muted">
+    Fast, easy, and reliable data bundle top-up — right from your phone.
+  </p>
+</div>
+
+<div class="row">
+  {% for offer in offers %}
+  <div class="col-md-4 mb-4">
+    <div class="card shadow-sm border-0">
+      <div class="card-body text-center">
+        <h5 class="card-title">{{ offer.name }}</h5>
+        <p class="card-text text-muted">{{ offer.description }}</p>
+        <h4 class="text-success mb-3">GHS {{ offer.price }}</h4>
+        <a href="#" class="btn btn-primary w-100">Buy Now</a>
+      </div>
+    </div>
+  </div>
+  {% empty %}
+  <p class="text-center text-muted">No bundle offers available yet.</p>
+  {% endfor %}
+</div>
+{% endblock %}

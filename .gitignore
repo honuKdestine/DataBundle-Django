@@ -1,0 +1,32 @@
+# Django stuff:
+*.log
+*.pot
+*.pyc
+__pycache__/
+db.sqlite3
+media/
+staticfiles/
+.env
+
+# VSCode settings
+.vscode/
+
+# Virtual environment
+venv/
+env/
+.myenv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Migrations cache
+*/migrations/__pycache__/
+*/migrations/*.pyc
+
+# Local testing files
+*.sqlite3
+*.db
+
+# Node stuff (in case you use frontend packages later)
+node_modules/
